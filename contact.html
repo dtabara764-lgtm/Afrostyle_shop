@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- header -->
+    <header>
+        <div class="logo">
+            AFROSTYLE SHOP
+        </div>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Acceuil</a>
+                </li>
+                <li>
+                    <a href="collection.html">Collections</a>
+                </li>
+                <li>
+                    <a href="produits.html">Produits</a>
+                </li>
+                <li><a href="about.html">Àpropos</a>
+                </li>
+                <li><a href="contact.html">Contact</a>
+                </li>
+            </ul>
+
+        </nav>
+
+    </header>
+    <!-- section contact -->
+    <section class="contact">
+        <h1 class="titreh1">Contactez-nous</h1>
+        <p>Nous sommes là pour répondre à toutes vos questions et vous aider à trouver les vêtements parfaits pour
+            exprimer votre style avec élégance. N'hésitez pas à nous contacter via les moyens suivants :
+        </p>
+        <form action="">
+            <label for="name">Nom complet:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Adresse e-mail:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="telephone">Numéro de téléphone:</label>
+            <input type="tel" id="telephone" name="telephone" required>
+
+            <label for="produit">Produits souhaités:</label>
+            <input type="text" id="produit" name="produit" required>
+
+            <label for="taille">Taille :</label>
+            <select id="taille" name="taille" required>
+                <option value="">Sélectionnez votre taille</option>
+                <option value="S">S</option>
+                <option value="M">M</option>
+                <option value="L">L</option>
+                <option value="XL">XL</option>
+            </select>
+            <Label for="couleur">Couleur préférée:</Label>
+            <input type="text" id="couleur" name="couleur" required>
+
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+
+            <button type="submit" class="boutons-contact">Envoyer</button>
+
+
+        </form>
+    </section>
+
+
+</body>
+
+</html>
